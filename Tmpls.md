@@ -85,9 +85,7 @@
 ## 1 HTML
 
 ### 1.1 Elements
-### 1.1 Elements
-### 1.1 Elements
-### 1.1 Elements
+### 11 Elements
 
 * Add closing tags to elements that aren't self-closing. [1]
 * Don't add the forward slash for self-closing elements. [2]
