@@ -82,9 +82,9 @@
 *
 
 
-## HTML {#html}
+## 1 HTML
 
-### Elements {#html-elements}
+### 1.1 Elements
 
 * Add closing tags to elements that aren't self-closing. [1]
 * Don't add the forward slash for self-closing elements. [2]
